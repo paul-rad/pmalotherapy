@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patricia Orlando Malo, LMFT | Online Therapy in California & Minnesota</title>
+<meta name="description" content="Individual online therapy for adults navigating anxiety, relationship concerns and family changes with Patricia Orlando Malo, LMFT.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="#home">
+<svg width="56" height="52" viewBox="0 0 60 54" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+<path stroke="#b66a36" d="M17 30a13 13 0 0 1 26 0M30 3v8M20 6l2 6M10 12l6 6M5 22l6 2M40 6l-2 6M50 12l-6 6M55 22l-6 2"/>
+<path d="M2 31Q13 26 29 32T58 30M5 38Q15 33 29 39T55 37M13 44Q19 42 29 46T47 45"/>
+</svg>
+<span>Patricia Orlando Malo<small>Licensed Marriage &amp; Family Therapist</small></span></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links"><a href="#specialties">Specialties</a><a href="#about">About Me</a><a href="#fees">Fees &amp; Insurance</a><a href="#faq">FAQ</a><a class="button" href="#contact">Get in Touch <i>↗</i></a></nav>
+</header>
+<main id="home">
+<section class="hero">
+<img class="scene" src="images/coast.png" alt="">
+<div>
+<div class="label">Online therapy in California &amp; Minnesota</div>
+<h1>Room to breathe.<br><em>Space to grow.</em></h1>
+<p>Individual therapy for adults navigating anxiety, relationship challenges, and changes in family life.</p>
+<div class="actions"><a class="button" href="#contact">Get in Touch <i>→</i></a><a class="under" href="#about">Meet Patricia</a></div>
+</div>
+</section>
+<section id="specialties">
+<div class="label">Specialties</div>
+<h2>How I can help</h2>
+<div class="grid">
+<article><img src="images/focus1.jpg" alt=""><h3>Anxiety &amp; worry</h3><p>When your mind keeps replaying yesterday or rehearsing tomorrow, we can explore what sets that cycle in motion and practice ways to come back to the present.</p></article>
+<article><img src="images/focus2.jpg" alt=""><h3>Relationships</h3><p>You can work on a relationship in individual therapy. We can look at recurring arguments, what you wish you could say, and how to ask for what you need.</p></article>
+<article><img src="images/focus3.jpg" alt=""><h3>Parenting &amp; family</h3><p>Adoption, separation, or a family member’s return from deployment can change everyone’s role. We can talk through those changes and how to stay connected.</p></article>
+</div>
+</section>
+<section id="about" class="split">
+<img class="portrait" src="images/patricia.jpg" alt="Patricia Orlando Malo, LMFT">
+<div><div class="label">About me</div><h2>Hi, I’m Patricia.</h2>
+<p>I’m a licensed marriage and family therapist based in Oakland, California, with over 30 years of experience in mental health. Since 1995, I’ve worked in private practice, provided crisis support, and served families on military installations overseas.</p>
+<p>I start by listening. Sometimes you need room to talk through something that’s been hard to put into words. Other times you want a concrete plan for a conversation you’ve been putting off. We can make space for both.</p>
+<p>I draw on cognitive behavioral therapy, mindfulness, and family systems work, depending on what you want to explore.</p>
+<strong>California LMFT #32463 &nbsp; · &nbsp; Minnesota LMFT #3410</strong></div>
+</section>
+<section id="fees">
+<div class="label">Practice details</div><h2>Fees &amp; insurance</h2>
+<p>Individual online sessions are <b>$175</b>. If cost is a concern, please ask about sliding-scale availability.</p>
+<p>I work with UnitedHealthcare, Optum, Sutter Health Plus, and Blue Shield of California. Please check your specific plan’s coverage for online therapy before scheduling.</p>
+<div class="insurers" role="group" aria-label="Insurance providers">
+  <img src="images/uhc.svg" alt="UnitedHealthcare">
+  <img src="images/optum.svg" alt="Optum">
+  <img src="images/shield.svg" alt="Blue Shield of California">
+  <img src="images/sutter.svg" alt="Sutter Health Plan, formerly Sutter Health Plus">
+  <img src="images/aetna.svg" alt="Aetna">
+</div>
+<p>If you have Aetna, please contact me to confirm whether I’m in your network.</p>
+<div id="faq"><h2>Frequently asked questions</h2>
+<details><summary>Who do you work with?</summary><p>I offer one-on-one therapy for adults, including older adults. You’re welcome to bring questions about your partner, children, or family to our individual sessions.</p></details>
+<details><summary>Can we meet in person?</summary><p>All appointments are online. I work with people located in California or Minnesota at the time of their session.</p></details>
+<details><summary>How do I schedule a first session?</summary><p><a href="#contact">Call or send a message</a> with your availability and any questions about fees or fit. You can keep the details of what brings you to therapy for our session.</p></details>
+</div></section>
+<section id="contact">
+<div class="label">Get in touch</div><h2>Let’s talk.</h2>
+<p>Call me or choose “Email Me” on my Psychology Today profile to ask about availability or request an appointment.</p>
+<div class="actions">
+<button type="button" class="button" id="phone" hidden>Show phone number</button>
+<a class="under" href="https://www.psychologytoday.com/us/therapists/patricia-orlando-malo-oakland-ca/1258865" target="_blank" rel="noopener">Psychology Today ↗</a>
+</div>
+</section>
+</main>
+<footer>© Patricia Orlando Malo, LMFT <a href="#home">Back to top ↑</a></footer>
+<script>
+const phone = document.querySelector('#phone');
+phone.hidden = false;
+phone.addEventListener('click', () => {
+  const digits = atob('NDE1ODczMzc3Mg==');
+  const call = document.createElement('a');
+  call.className = 'button';
+  call.href = 'tel:+1' + digits;
+  call.textContent = digits.replace(/^(\d{3})(\d{3})(\d{4})$/, '($1) $2-$3');
+  phone.replaceWith(call);
+  call.focus();
+});
+const menu=document.querySelector('#menu');
+function toggle(open){
+ document.querySelector('nav').classList.toggle('open',open);
+ menu.setAttribute('aria-expanded',open);
+ menu.textContent=open?'Close':'Menu';
+}
+menu.onclick=()=>toggle(menu.getAttribute('aria-expanded')==='false');
+document.querySelector('header').addEventListener('click',e=>{if(e.target.closest('a'))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
+</script>
+</body></html>
